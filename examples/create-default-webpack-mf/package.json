@@ -12,10 +12,10 @@
     "build": "lerna run build --scope=default_webpack_mf_second --scope=default_webpack_mf_first"
   },
   "devDependencies": {
-    "lerna": "^4.0.0"
+    "lerna": "^9.0.7"
   },
   "dependencies": {
     "zephyr-edge-contract": "^0.0.17",
-    "zephyr-webpack-plugin": "^0.0.17"
+    "zephyr-webpack-plugin": "^0.1.15"
   }
 }
