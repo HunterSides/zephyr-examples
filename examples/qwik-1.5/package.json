@@ -29,8 +29,8 @@
     "qwik": "qwik"
   },
   "devDependencies": {
-    "@builder.io/qwik": "^1.5.2",
-    "@builder.io/qwik-city": "^1.5.2",
+    "@builder.io/qwik": "^1.19.2",
+    "@builder.io/qwik-city": "^1.19.2",
     "@netlify/edge-functions": "^2.0.0",
     "@types/eslint": "^8.56.6",
     "@types/node": "^20.11.30",
@@ -38,14 +38,14 @@
     "@typescript-eslint/parser": "^7.3.1",
     "eslint": "^8.57.0",
     "eslint-plugin-qwik": "^1.5.2",
-    "netlify-cli": "^15.0.0",
+    "netlify-cli": "^24.10.0",
     "open": "^10.1.0",
     "prettier": "^3.2.5",
     "typescript": "5.3.3",
     "undici": "*",
-    "vite": "^5.1.6",
-    "vite-plugin-inspect": "^0.8.4",
-    "vite-plugin-zephyr": "^0.0.13",
+    "vite": "^8.0.5",
+    "vite-plugin-inspect": "^0.8.9",
+    "vite-plugin-zephyr": "^1.0.1",
     "vite-tsconfig-paths": "^4.2.1"
   }
 }
