@@ -16,6 +16,6 @@
   },
   "dependencies": {
     "zephyr-edge-contract": "^0.0.17",
-    "zephyr-webpack-plugin": "^0.0.17"
+    "zephyr-webpack-plugin": "^1.1.1"
   }
 }
