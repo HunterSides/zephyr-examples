@@ -38,14 +38,14 @@
     "@typescript-eslint/parser": "^7.3.1",
     "eslint": "^8.57.0",
     "eslint-plugin-qwik": "^1.5.2",
-    "netlify-cli": "^15.0.0",
+    "netlify-cli": "^26.0.2",
     "open": "^10.1.0",
     "prettier": "^3.2.5",
     "typescript": "5.3.3",
     "undici": "*",
     "vite": "^5.1.6",
     "vite-plugin-inspect": "^0.8.4",
-    "vite-plugin-zephyr": "^0.0.13",
+    "vite-plugin-zephyr": "^1.1.1",
     "vite-tsconfig-paths": "^4.2.1"
   }
 }
